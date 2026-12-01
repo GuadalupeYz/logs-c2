@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entorno virtual y variables locales
+venv/
+.venv/
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs de prueba generados localmente
+*.log
